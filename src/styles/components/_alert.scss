@@ -1,0 +1,16 @@
+@use '../tokens' as *;
+
+.alert {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+  padding: $space-md;
+  border-radius: $radius-md;
+  border-left: 4px solid transparent;
+
+  &--success { background: #DCFCE7; border-left-color: var(--color-success); }
+  &--error { background: #FFE4E6; border-left-color: var(--color-error); }
+
+  &__title { font-weight: $font-weight-semibold; font-size: $font-size-md; }
+  &__text { font-size: $font-size-sm; color: var(--color-text-muted); }
+}

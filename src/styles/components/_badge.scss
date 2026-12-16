@@ -1,0 +1,15 @@
+@use '../tokens' as *;
+
+.badge {
+  display: inline-flex;
+  padding: 2px $space-sm;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  text-transform: uppercase;
+
+  &--success { background: #DCFCE7; color: #166534; }
+  &--warning { background: #FEF3C7; color: #92400E; }
+  &--error { background: #FFE4E6; color: #9F1239; }
+  &--info { background: #DBEAFE; color: #1E40AF; }
+}
